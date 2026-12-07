@@ -78,7 +78,10 @@
         </figure>
         <figure class="reel reel--trippy" id="video-group-trippy">
           <figcaption><strong>GroupTrippy</strong><span>Same trip, two ways to plan it.</span></figcaption>
-          <video controls playsinline preload="metadata" src="../assets/video/grouptrippy-paris.mp4#t=0.5"></video>
+          <div class="reel-video-frame">
+            <video controls playsinline preload="metadata" src="../assets/video/grouptrippy-paris.mp4#t=0.5"></video>
+            <span class="reel-title-mask" aria-hidden="true"></span>
+          </div>
           <button class="reel-fullscreen" type="button" aria-label="Watch GroupTrippy fullscreen" hidden>⛶ Watch fullscreen</button>
           <span class="reel-error" role="status"></span>
         </figure>
@@ -106,15 +109,27 @@
 <script>
   document.querySelectorAll('.reel').forEach((reel) => {
     const video = reel.querySelector('video');
+    const fullscreenTarget = reel.querySelector('.reel-video-frame') || video;
     const button = reel.querySelector('.reel-fullscreen');
     const error = reel.querySelector('.reel-error');
-    if (!video.requestFullscreen && !video.webkitEnterFullscreen) return;
+    const titleMask = reel.querySelector('.reel-title-mask');
+    if (titleMask) {
+      const updateTitleMask = () => {
+        const time = video.currentTime;
+        const shouldMask = time < 2.5 || (time >= 25 && time < 28.4);
+        titleMask.classList.toggle('is-visible', shouldMask);
+      };
+      video.addEventListener('timeupdate', updateTitleMask);
+      video.addEventListener('seeked', updateTitleMask);
+      updateTitleMask();
+    }
+    if (!fullscreenTarget.requestFullscreen && !video.webkitEnterFullscreen) return;
     button.hidden = false;
     button.addEventListener('click', async () => {
       error.textContent = '';
       try {
-        if (video.requestFullscreen) {
-          await video.requestFullscreen();
+        if (fullscreenTarget.requestFullscreen) {
+          await fullscreenTarget.requestFullscreen();
         } else {
           video.webkitEnterFullscreen();
         }
