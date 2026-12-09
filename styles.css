@@ -192,6 +192,9 @@ a:hover { color: #C8102E; text-decoration-color: currentColor; }
 .facts dd { margin: 0; font-size: 16px; }
 .about .statement { margin: 0; font-size: clamp(20px, 2.4vw, 28px); line-height: 1.4; max-width: 26ch; font-weight: 600; letter-spacing: -0.015em; text-wrap: pretty; }
 
+.policy-updated { margin: 22px 0 0; }
+.policy { max-width: 40rem; margin: 18px 0 0; line-height: 1.65; text-wrap: pretty; }
+
 /* Footer */
 .site-footer { border-top: 1px solid var(--line); }
 .site-footer { position: relative; z-index: 1; }
