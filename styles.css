@@ -141,6 +141,7 @@ a:hover { color: #C8102E; text-decoration-color: currentColor; }
 .cards > li[id] .num { background: none; color: var(--c-accent); -webkit-text-fill-color: var(--c-accent); }
 
 #get-recd-lv { --c-bg: #05070D; --c-glow: radial-gradient(120% 90% at 100% 0%, rgba(29,78,216,.42), transparent 60%); --c-ink: #fff; --c-muted: #AEB6C6; --c-line: #05070D; --c-qr-line: transparent; --c-tag: rgba(255,255,255,.08); --c-accent: #7D97FF; --c-bar: #1D4ED8; --c-btn: #1D4ED8; --c-btn-hover: #3263F5; --c-hover-line: #1D4ED8; --c-shadow: rgba(29,78,216,.6); --c-mark-bg: #1D4ED8; }
+#get-recd-lv .mark { font-size: 15px; font-weight: 800; letter-spacing: -0.04em; }
 
 #say-it-with-a-bloom { --c-bg: #FEF3F0; --c-glow: radial-gradient(110% 90% at 100% 0%, rgba(246,176,196,.45), transparent 60%); --c-ink: #3B2418; --c-muted: #7A5A48; --c-line: #F6DCD3; --c-qr-line: #F6DCD3; --c-tag: rgba(255,255,255,.7); --c-accent: #9B603F; --c-bar: #9B603F; --c-btn: #9B603F; --c-btn-hover: #7E4C30; --c-hover-line: #E8BBA8; --c-shadow: rgba(155,96,63,.35); --c-mark-bg: #fff; --c-head: Georgia, "Times New Roman", serif; --c-head-weight: 400; --c-head-track: -0.01em; --c-head-size: 29px; }
 #say-it-with-a-bloom .mark { font-size: 24px; border-radius: 50%; box-shadow: 0 0 0 1px #F6DCD3, 0 6px 16px -8px rgba(155,96,63,.5); }
