@@ -4,6 +4,7 @@ Plain HTML + CSS with small scripts for the video fullscreen buttons and the Pri
 
 ## Files
 - `index.html` — homepage (header, hero, project cards with QR codes + URL labels, about, footer)
+- `services/index.html` — services for small businesses, with prices and a contact email
 - `commercials/index.html` — video portfolio with native playback controls and fullscreen buttons where supported
 - `qr/index.html` — printable QR sheet (letter size, two-column grid across pages). Private: not linked from the site, marked noindex. Visit dottielabs.com/qr directly.
 - `styles.css` — all styles, including the print stylesheet
