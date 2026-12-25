@@ -3,7 +3,8 @@
 Plain HTML + CSS with small scripts for the video fullscreen buttons and the Print button on the QR sheet. No build step, no framework.
 
 ## Files
-- `index.html` — homepage (header, hero, project cards with QR codes + URL labels, about, footer)
+- `index.html` — homepage (header, hero, software card, project cards with QR codes + URL labels, about, footer)
+- `strikeline/index.html` — Strikeline product page, with Personal and Firm licenses and a Payhip checkout link
 - `services/index.html` — services for small businesses, with prices and a contact email
 - `commercials/index.html` — video portfolio with native playback controls and fullscreen buttons where supported
 - `qr/index.html` — printable QR sheet (letter size, two-column grid across pages). Private: not linked from the site, marked noindex. Visit dottielabs.com/qr directly.
@@ -14,6 +15,8 @@ Plain HTML + CSS with small scripts for the video fullscreen buttons and the Pri
 - `assets/favicon-32.png`, `assets/favicon-192.png`, `assets/apple-touch-icon.png` — icons from the flame
 - `assets/rings.svg` — top-right decorative rings
 - `assets/qr/*.svg` — QR codes (error correction M, 4-module quiet zone, dark on white or transparent)
+- `assets/strikeline/cover.png` — Strikeline share image
+- `assets/strikeline/app.png` — Strikeline app screenshot used on `/strikeline/`
 
 ## Open locally
 Open `index.html` in a browser, or in VS Code use the Live Server extension. (The `/` logo link and `qr/` folder link work best when served, not opened as a file.)
