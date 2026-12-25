@@ -3,7 +3,7 @@
 Plain HTML + CSS with small scripts for the video fullscreen buttons and the Print button on the QR sheet. No build step, no framework.
 
 ## Files
-- `index.html` — homepage (header, hero, software card, project cards with QR codes + URL labels, about, footer)
+- `index.html` — homepage (header, hero, project cards with QR codes + URL labels, software card, about, footer)
 - `strikeline/index.html` — Strikeline product page, with Personal and Firm licenses and a Payhip checkout link
 - `services/index.html` — services for small businesses, with prices and a contact email
 - `commercials/index.html` — video portfolio with native playback controls and fullscreen buttons where supported
