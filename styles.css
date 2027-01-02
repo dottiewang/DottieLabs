@@ -308,6 +308,7 @@ a:hover { color: #C8102E; text-decoration-color: currentColor; }
 .help-prices { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 0 !important; }
 .help-prices span { display: inline-flex; align-items: center; padding: 6px 12px; border-radius: 999px; background: #F4F1EA; color: var(--ink); font-size: 14px; font-weight: 700; }
 .steps { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.offer .steps { margin: 0 0 24px; }
 .step-num { margin: 0 0 14px; font-size: 13px; font-weight: 700; letter-spacing: .12em; color: #C8102E; }
 .steps p:last-child { margin: 10px 0 0; color: var(--muted); font-size: 16px; line-height: 1.5; }
 .contact-grid { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, .8fr); gap: 32px 48px; align-items: start; }
